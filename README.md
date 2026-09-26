@@ -1,6 +1,6 @@
 <div align="center">
 
-<h1 align="center">LaST-VLA: Thinking in Latent Spatio-Temporal Space for Vision-Language-Action in Autonomous Driving</h1>
+<h1 align="center">[🎉NeurIPS 2026]LaST-VLA: Thinking in Latent Spatio-Temporal Space for Vision-Language-Action in Autonomous Driving</h1>
 Yuechen Luo<sup>1,2*</sup>, Fang Li<sup>2*</sup>, Shaoqing Xu<sup>2*,‡</sup>, Yang Ji<sup>2</sup>, Zehan Zhang<sup>2</sup>, Bing Wang<sup>2</sup>, Yuannan Shen<sup>2</sup>, Jianwei Cui<sup>2</sup>, Long Chen<sup>2</sup>, Guang Chen<sup>2</sup>, Hangjun Ye<sup>2</sup>, Zhi-xin Yang<sup>3</sup>, Fuxi Wen<sup>1</sup>
 
 <sup>1</sup> Tsinghua University, <sup>2</sup> Xiaomi EV, <sup>3</sup> University of Macau
@@ -8,7 +8,7 @@ Yuechen Luo<sup>1,2*</sup>, Fang Li<sup>2*</sup>, Shaoqing Xu<sup>2*,‡</sup>, 
 (\*) Equal contribution. (‡) Project leader.
 
 
-<a href="https://arxiv.org/abs/2603.01928"><img src='https://img.shields.io/badge/arXiv-LaST-VLA-red' alt='Paper PDF'></a>
+<a href="[https://arxiv.org/abs/2603.01928](https://arxiv.org/abs/2603.01928)"><img src='https://img.shields.io/badge/arXiv-LaST-VLA-red' alt='Paper PDF'></a>
 
 
 </div>
@@ -36,6 +36,10 @@ While Vision-Language-Action (VLA) models have revolutionized autonomous driving
     <p><strong>Qualitative visualization comparing the Textual CoT baseline (Red) and LaST-VLA (Green).</strong> <strong>(a) Drivable Area Compliance (DAC):</strong> Our method maintains precise lane adherence, whereas the baseline violates spatial boundaries. <strong>(b) Time-to-Collision (TTC):</strong> Our method accurately anticipates dynamics to avoid rear-end collisions, while the baseline fails to brake effectively.</p>
   </div>
 </div>
+
+## News
+
+`[2026/09/24]` LaST-VLA is accepted by **NeurIPS 2026**🎉🎉🎉!
 
 ## Currently Supported Features
 
